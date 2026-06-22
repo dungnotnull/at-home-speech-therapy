@@ -1,0 +1,16 @@
+{
+  "idea_number": 230,
+  "skill_name": "at-home-speech-therapy",
+  "cluster": "health-wellness",
+  "status": "completed",
+  "phases": {
+    "0": "completed",
+    "1": "completed",
+    "2": "completed",
+    "3": "completed",
+    "4": "completed",
+    "5": "completed"
+  },
+  "completed_date": "2026-06-22",
+  "notes": "All phases implemented. Production-grade code ready for open-source release."
+}
